@@ -4,6 +4,14 @@ A coursework portfolio layout built while learning front-end development. The sa
 
 [Actual personal portfolio](https://mek-khondakar.github.io/Emran-portfolio/)
 
+**[Open live demo](https://mek-khondakar.github.io/personal-portfolio-practice/)**
+
+## Desktop preview
+
+![Desktop screenshot of the live practice project](docs/desktop-preview.jpg)
+
+*Captured from the live site in a desktop browser.*
+
 ## Features and learning outcomes
 - Navigation, hero, about, skills and resume sections
 - CSS flexbox and responsive layout
